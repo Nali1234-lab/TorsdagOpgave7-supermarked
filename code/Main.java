@@ -7,9 +7,9 @@ import java.util.List;
 public class Main {
     public static void main(String[] args) {
         VareManager vareManager = new VareManager();
-        vareManager.indlaesVarer("C:\\Users\\Nalia\\IdeaProjects\\Torsdagsopgaver-7---Supermarked\\data/varer.csv");
+        vareManager.indlaesVarer("data/varer.csv");
 
-        vareManager.indlaesTilbud("C:\\Users\\Nalia\\IdeaProjects\\Torsdagsopgaver-7---Supermarked\\data/tilbud.csv");
+        vareManager.indlaesTilbud("data/tilbud.csv");
 
 
         Kasseapparat kasse = new Kasseapparat(vareManager);
